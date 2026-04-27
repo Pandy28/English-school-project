@@ -328,8 +328,7 @@ export default function App() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false, amount: 0.18 }}
               transition={{ duration: 0.5, delay: i * 0.08 }}
-              whileHover={{ y: -7, scale: 1.015 }}
-              transition={{ type: "spring", stiffness: 260, damping: 20 }}
+              whileHover={{ y: -7, scale: 1.015, transition: { type: "spring", stiffness: 260, damping: 20 } }}
               className="overflow-hidden rounded-3xl border border-white/10 bg-neutral-900/90 shadow-xl shadow-black/20 backdrop-blur-sm transition hover:border-fuchsia-400/35 hover:shadow-fuchsia-900/20"
             >
               <img
@@ -405,8 +404,7 @@ export default function App() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: false, amount: 0.15 }}
             transition={{ duration: 0.55 }}
-            whileHover={{ y: -7, scale: 1.015 }}
-              transition={{ type: "spring", stiffness: 260, damping: 20 }}
+            whileHover={{ y: -7, scale: 1.015, transition: { type: "spring", stiffness: 260, damping: 20 } }}
               className="overflow-hidden rounded-3xl border border-white/10 bg-neutral-900/90 shadow-xl shadow-black/20 backdrop-blur-sm transition hover:border-fuchsia-400/35 hover:shadow-fuchsia-900/20"
           >
             <div className="relative h-80 overflow-hidden">
